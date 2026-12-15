@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Белов Александр Григорьевич — юрист по гражданским делам</title>
+<meta name="description" content="Белов Александр Григорьевич — юрист по гражданским делам. Практика с 2004 года. Договорные отношения, арбитраж, банкротство, корпоративные споры, недвижимость и строительство.">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --navy: #0f1e33;
+  --navy-soft: #1c2f4a;
+  --ink: #1a1a1a;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --bg-soft: #f8fafc;
+  --accent: #b08d57;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: #ffffff;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-soft) 100%);
+  color: #ffffff;
+  padding: 96px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+header::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent) 0%, rgba(176,141,87,0.2) 100%);
+}
+.header-eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 22px;
+  font-weight: 500;
+}
+h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.subtitle {
+  font-size: 1.2rem;
+  color: rgba(255,255,255,0.78);
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+.header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.65);
+}
+.header-meta span::before {
+  content: "";
+  display: inline-block;
+  width: 6px; height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 72px 0;
+}
+section.alt {
+  background: var(--bg-soft);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.section-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+  margin-bottom: 28px;
+}
+.about p {
+  font-size: 1.08rem;
+  color: #374151;
+  max-width: 700px;
+}
+
+/* ---------- Services ---------- */
+.services-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+.services-grid li {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  padding: 22px 24px;
+  font-size: 1.02rem;
+  color: var(--ink);
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.services-grid li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(15,30,51,0.08);
+}
+
+/* ---------- Contacts ---------- */
+.contact-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.contact-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  padding: 24px 26px;
+}
+.contact-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.contact-card a,
+.contact-card .value {
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.contact-card a:hover { border-color: var(--accent); }
+.contact-card .hint {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 6px;
+  font-weight: 400;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.55);
+  padding: 28px 0;
+  font-size: 0.85rem;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .container { padding: 0 20px; }
+  header { padding: 64px 0 56px; }
+  h1 { font-size: 1.9rem; }
+  .subtitle { font-size: 1.02rem; }
+  section { padding: 52px 0; }
+  .section-title { font-size: 1.35rem; }
+  .services-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-eyebrow">Юрист · практика с 2004 года</div>
+    <h1>Белов<br>Александр Григорьевич</h1>
+    <div class="subtitle">Юрист по гражданским делам</div>
+    <div class="header-meta">
+      <span>Договорные отношения</span>
+      <span>Арбитраж</span>
+      <span>Банкротство</span>
+    </div>
+  </div>
+</header>
+
+<section class="about">
+  <div class="container">
+    <div class="section-label">О себе</div>
+    <h2 class="section-title">Спокойно, точно, по делу</h2>
+    <p>Юрист по гражданским делам, практика с 2004 года. Специализируюсь на договорных отношениях, арбитраже, банкротстве, корпоративных спорах, а также на вопросах недвижимости и строительства. Возможна онлайн-встреча в Яндекс.Телемост — если так удобнее.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="section-label">Направления работы</div>
+    <h2 class="section-title">Чем я могу помочь</h2>
+    <ul class="services-grid">
+      <li>Договорные отношения</li>
+      <li>Арбитраж</li>
+      <li>Банкротство</li>
+      <li>Корпоративные споры</li>
+      <li>Недвижимость и строительство</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-label">Контакты</div>
+    <h2 class="section-title">Связаться</h2>
+    <ul class="contact-grid">
+      <li class="contact-card">
+        <span class="contact-label">Телефон</span>
+        <a href="tel:+79919410015">+7 991 941-00-15</a>
+      </li>
+      <li class="contact-card">
+        <span class="contact-label">Почта</span>
+        <a href="mailto:belov19@yandex.ru">belov19@yandex.ru</a>
+      </li>
+      <li class="contact-card">
+        <span class="contact-label">Онлайн-встреча</span>
+        <a href="https://telemost.yandex.ru/" target="_blank" rel="noopener">Яндекс.Телемост</a>
+        <span class="hint">По предварительной договорённости</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© Белов Александр Григорьевич</div>
+</footer>
+
+</body>
+</html>
